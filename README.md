@@ -55,6 +55,8 @@ Sous Windows, remplacer `./mvnw` par `mvnw.cmd`.
 
 L'application est disponible sur `http://localhost:8080`.
 
+![capture de l'interface](img.png)
+
 ## Points d'accès
 
 | Méthode | URL | Description |
